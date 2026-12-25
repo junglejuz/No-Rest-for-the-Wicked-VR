@@ -1,0 +1,26 @@
+build/
+dist/
+.vs/
+*.user
+*.suo
+*.log
+*.dll
+*.exe
+*.pdb
+__pycache__/
+# local only: game cover art, work notes, captures, reverse-engineering output, backups
+images/discord/
+backup/
+captures/
+evidence/
+notes/
+re/
+meta.pkl
+vrmod.json
+PLAN.md
+HANDOVER.md
+FIX_CHANGES.md
+tools/*
+!tools/make_package.py
+!tools/panel_preview.cpp
+!tools/test_*.cpp

@@ -1,0 +1,26 @@
+No Rest for the Wicked VR (NrtwVR) - third-party notices
+
+The mod as a whole is distributed under the GNU General Public License v3.0 (LICENSE), with its source at
+https://github.com/junglejuz/No-Rest-for-the-Wicked-VR
+
+It uses or bundles:
+
+1. Dear ImGui - MIT License - Copyright (c) 2014-2026 Omar Cornut
+   https://github.com/ocornut/imgui   (licenses/DearImGui-MIT.txt)
+
+2. MinHook - BSD 2-Clause License - Copyright (C) 2009-2017 Tsuda Kageyu
+   https://github.com/TsudaKageyu/minhook   (licenses/MinHook-BSD-2-Clause.txt)
+
+3. Khronos OpenXR Loader (openxr_loader.dll) - Apache License 2.0 - Copyright (c) 2017-2026 The Khronos Group Inc.
+   https://github.com/KhronosGroup/OpenXR-SDK   (licenses/OpenXR-loader-Apache-2.0.txt)
+
+4. Stereo Rebuild (src/recon/) - GNU General Public License v3.0
+   Adapted, through our own mods, from GOTGVR (Guardians of the Galaxy VR) by BerZerker96.
+
+5. Contrast-adaptive sharpening shader - follows the idea of AMD FidelityFX CAS (MIT License,
+   Copyright (c) Advanced Micro Devices, Inc.).
+
+6. The per-eye view approach for this engine was informed by the MIT-licensed OriVR / OriWotWVR work by scubasteve2365.
+
+No Rest for the Wicked belongs to Moon Studios. This is an unofficial fan-made mod, not affiliated with or endorsed by them.
+No game files are included.
